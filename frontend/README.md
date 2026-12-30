@@ -1,0 +1,76 @@
+AccessCheck – Public Place Accessibility Checker
+
+About the Project
+
+AccessCheck is a web-based application designed to help people find verified accessible public places and contribute accessibility reports.
+
+The platform aims to make public-place accessibility information easier to discover and share.
+
+Objectives
+
+- Help users discover accessible public places.
+- Provide accessibility information about locations.
+- Allow users to contribute accessibility reports.
+- Promote inclusive and accessible communities.
+
+Main Modules
+
+Frontend
+
+- User interface
+- Navigation
+- Place listings
+- Accessibility information
+- Accessibility reports
+
+Backend
+
+- Application APIs
+- Data management
+- User and report management
+
+Technology Stack
+
+- Frontend: React.js, Vite, JavaScript
+- Backend: [Add your backend technology]
+- Database: [Add your database]
+- Version Control: Git and GitHub
+
+Project Structure
+
+AccessCheck/
+├── backend/
+├── frontend/
+└── README.md
+
+Installation and Setup
+
+1. Clone the repository
+
+git clone https://github.com/VarshiniBR27/Access-Check.git
+
+2. Open the project
+
+cd Access-Check
+
+3. Start the frontend
+
+cd frontend
+npm install
+npm run dev
+
+4. Start the backend
+
+Refer to the backend setup instructions once its technology and dependencies are configured.
+
+Project Status
+
+Under Development.
+
+Repository
+
+https://github.com/VarshiniBR27/Access-Check
+
+License
+
+To be decided.
