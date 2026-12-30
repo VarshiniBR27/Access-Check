@@ -1,0 +1,9 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350">
+<rect width="1200" height="350" fill="#075B48"/>
+<circle cx="1000" cy="170" r="130" fill="#0B8065"/>
+<circle cx="1000" cy="170" r="85" fill="#18A47E"/>
+<text x="70" y="135" font-size="65" font-weight="bold" fill="white" font-family="Arial">AccessCheck</text>
+<text x="75" y="190" font-size="27" fill="white" font-family="Arial">Public Place Accessibility Checker</text>
+<text x="75" y="245" font-size="20" fill="#D4F5E9" font-family="Arial">Making public places accessible for everyone.</text>
+<text x="1000" y="195" font-size="90" text-anchor="middle" fill="white" font-family="Arial">♿</text>
+</svg>

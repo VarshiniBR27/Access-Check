@@ -1,4 +1,6 @@
-AccessCheck – Public Place Accessibility Checker
+﻿![AccessCheck](assets/accesscheck-banner.svg)
+
+AccessCheck â€“ Public Place Accessibility Checker
 
 About the Project
 
@@ -39,9 +41,9 @@ Technology Stack
 Project Structure
 
 AccessCheck/
-├── backend/
-├── frontend/
-└── README.md
+â”œâ”€â”€ backend/
+â”œâ”€â”€ frontend/
+â””â”€â”€ README.md
 
 Installation and Setup
 
