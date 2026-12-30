@@ -76,3 +76,43 @@ https://github.com/VarshiniBR27/Access-Check
 License
 
 To be decided.
+
+---
+
+## Key Features
+
+- Accessible public-place discovery.
+- Interactive map integration.
+- Accessibility information and place details.
+- User authentication.
+- Accessibility reporting and contributions.
+- Accessibility score display.
+- Protected user routes.
+- Emergency SOS interface.
+- Responsive user interface.
+
+## Project Goals
+
+1. Improve accessibility awareness.
+2. Help users identify accessible public places.
+3. Encourage community contributions.
+4. Make accessibility information easier to access.
+
+## Future Enhancements
+
+- AI-powered accessibility recommendations.
+- Verified accessibility reports.
+- Advanced search and filtering.
+- Real-time accessibility updates.
+- Mobile application integration.
+
+## Screenshots
+
+Project screenshots will be added here.
+
+## Development
+
+This project is currently under development. Features and documentation may change as development progresses.
+
+---
+
