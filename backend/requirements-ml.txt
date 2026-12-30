@@ -1,0 +1,5 @@
+# Optional machine-learning extras. These are NOT required to run AccessCheck.
+# The /api/admin/ml/summary endpoint returns available: false with an honest
+# reason until this dependency is installed and enough verified data exists.
+# Install with: .venv\Scripts\python -m pip install -r requirements-ml.txt
+scikit-learn>=1.4

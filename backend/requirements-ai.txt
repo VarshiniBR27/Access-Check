@@ -1,0 +1,7 @@
+# Optional AI extras. These are NOT required to run AccessCheck.
+# Recommended Python 3.11 or 3.12 for best wheel availability.
+opencv-python>=4.10
+numpy>=1.26
+
+# For custom-trained accessibility detection models (requires model weights):
+# ultralytics>=8.3
