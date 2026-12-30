@@ -1,0 +1,17 @@
+﻿flowchart TD
+    A[User] --> B[React + Vite Frontend]
+    B --> C[Authentication]
+    B --> D[Accessibility Place Search]
+    B --> E[Accessibility Reports]
+    B --> F[Interactive Map]
+    C --> G[Backend API]
+    D --> G
+    E --> G
+    F --> G
+    G --> H[Database]
+    G --> I[External Map Services]
+
+    style A fill:#d9f2e6,stroke:#087f5b
+    style B fill:#d9eaff,stroke:#2463a6
+    style G fill:#fff0cc,stroke:#b7791f
+    style H fill:#f3e8ff,stroke:#8052a0
